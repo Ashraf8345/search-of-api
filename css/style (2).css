@@ -1,0 +1,252 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+/* start nav home section */
+
+.nav-home{
+    height: 60px;
+    background-color: #212121;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-home a{
+    text-decoration: none;
+    color: white;
+    margin-left: 10px;
+    font-family: monospace;
+    font-size: 16px;
+    letter-spacing: 2px;
+}
+
+/* end nav home section */
+
+/* start header home section */
+
+.header-home{
+    height: 650px;
+    background-image: url(../img/back.jpg);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.header-home h2{
+    color: white;
+    font-family: monospace;
+    font-size: 23px;
+    margin-bottom: 13px;
+    letter-spacing: 2px;
+}
+
+.header-home p{
+    font-family: monospace;
+    color: white;
+    font-size: 15px;
+    margin-bottom: 18px;
+    letter-spacing: 1px;
+}
+
+.header-home button{
+    color: #fff;
+    background-color: #2c9279;
+    padding: 18px;
+    margin: 7px;
+    border: none;
+    border-radius: 3px;
+    font-family: monospace;
+    font-size: 19px;
+}
+
+.header-home button:nth-of-type(1){
+    background-color: #6f0f41;
+}
+
+/* end header home section */
+
+/* start main home section */
+
+.Children-home h1{
+    font-family: monospace;
+    text-align: center;
+    font-size: 25px;
+    margin-bottom: 20px;
+    margin-top: 25px;
+    letter-spacing: 2px;
+}
+
+.Children-home hr{
+    width: 16%;
+    height: 6px;
+    text-align: center;
+    background-color: red;
+    margin: auto;
+    border: none;
+    margin-bottom: 15px;
+
+}
+
+.Children-contant{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+.Children-contant img{
+    width: 40%;
+    margin-bottom:20px ;
+}
+
+.Children-contant p{
+    width: 40%;
+    text-align: center;
+    font-family: monospace;
+    font-size: 22px;
+    margin-top: 200px;
+}
+
+.Children-contant p::first-letter{
+    font-size: 48px;
+    color: red;
+}
+
+
+/* end main home section */
+
+/* start section home */
+
+.section-home{
+    background-color: #f9f9f9;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    margin-top: 20px;
+}
+
+.secton-contant {
+    width: 40%;
+    border: 2px solid #00000026;
+    margin-bottom: 20px;
+    padding: 15px;
+    border-radius: 11px;
+    background-color: white;
+    margin-top: 15px;
+
+}
+
+.secton-contant img{
+    width: 84%;
+}
+
+.secton-contant p{
+    font-family: monospace;
+    font-size: 20px;
+    line-height: 1.5;
+    letter-spacing: 2px;
+    margin-top: 10px;
+}
+
+/* end section home */
+
+/* start contact home section */
+
+.contact-home{
+    height: 450px;
+    background-image: url(../img/contact\ us.gif);
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.contact-contant h3{
+    color: white;
+    text-align: center;
+    font-family: monospace;
+    font-size: 31px;
+    margin-bottom: 25px;
+    letter-spacing: 3px;
+}
+
+.contact-contant input{
+    width: 900px;
+    height: 31px;
+    font-family: monospace;
+    font-size: 20px;
+    padding: 7px;
+    margin-bottom: 20px;
+    border: none;
+    border-radius: 5px;
+}
+
+.contact-contant textarea{
+    font-family: monospace;
+    width: 900px;
+    height: 45px;
+    margin-bottom: 20px;
+    font-size: 20px;
+    padding: 9px
+}
+
+.contact-contant button{
+    background-color: #212121;
+    color: #f9f9f9;
+    font-size: 25px;
+    padding: 13px;
+    text-align: center;
+    margin-left: 409px;
+    margin-top: 10px;
+}
+
+/* end contact home section */
+
+/* start footer home section */
+
+.footer-home{
+    height: 300px;
+    background-image: url(../img/html-color-codes-color-tutorials-hero-00e10b1f.jpg);
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer-contant h3{
+    font-family: monospace;
+    font-size: 25px;
+    color: white;
+    margin-bottom: 25px;
+    letter-spacing: 2px;
+    text-align: center;
+}
+
+.footer-contant input{
+    font-family: monospace;
+    font-size: 20px;
+    height: 32px;
+    width: 900px;
+    margin-bottom: 25px;
+    padding: 6px;
+    border: none;
+    border-radius: 4px;
+}
+
+.footer-contant button{
+    background-color: #212121;
+    color: #f9f9f9;
+    font-size: 25px;
+    padding: 13px;
+    text-align: center;
+    margin-left: 409px;
+    margin-top: 10px;
+}
+
+/* end footer home section */
